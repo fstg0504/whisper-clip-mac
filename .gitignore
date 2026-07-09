@@ -1,0 +1,8 @@
+.build/
+.swiftpm/
+DerivedData/
+WhisperClip.app/
+models/*.bin
+vendor/
+*.xcuserdata
+.DS_Store
